@@ -1,0 +1,25 @@
+# Flutter/Dart generated
+.dart_tool/
+.packages
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Build outputs
+build/
+
+# IDE and tooling
+.idea/
+.vscode/
+
+# Optional local logs
+*.log
+
+# Flutter desktop generated files
+linux/flutter/generated_plugin_registrant.*
+linux/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_registrant.*
+windows/flutter/generated_plugins.cmake
+macos/Flutter/GeneratedPluginRegistrant.*
+
+Projet_ESILV/

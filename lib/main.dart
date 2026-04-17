@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       title: 'Green track',
       theme: ThemeData(
         fontFamily: 'PlusJakartaSans',
-        colorScheme: .fromSeed(
+        colorScheme: ColorScheme.fromSeed(
           seedColor: AppColors.primary,
           primary: AppColors.primary,
           secondary: AppColors.secondary,
@@ -27,7 +27,14 @@ class MyApp extends StatelessWidget {
           foregroundColor: AppColors.primary,
           centerTitle: false,
         ),
-        sliderTheme: SliderThemeData(year2023: false),
+        sliderTheme: SliderThemeData(
+          year2023: false,
+          activeTrackColor: AppColors.primary,
+          inactiveTrackColor: AppColors.disabled,
+          thumbColor: AppColors.primary,
+          overlayColor: AppColors.primary.withValues(alpha: 0.12),
+          trackHeight: 3.0,
+        ),
       ),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,

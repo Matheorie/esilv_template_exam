@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## Students
+- Gauthier Le Brun
+- Mathéo Judenne
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
